@@ -1,6 +1,6 @@
 /* Service worker da web app do Digital Radar Škoda: com rede, abre sempre a versão publicada;
    sem rede, abre a última versão guardada. Gerado por ferramentas/fazer_app.py: não editar à mão. */
-const CACHE = "radar-skoda-a3a26c91fab3";
+const CACHE = "radar-skoda-5d5890f0020d";
 const BASE = ["./", "./manifest.webmanifest", "./icones/icone-192.png", "./icones/icone-512.png",
               "./icones/icone-maskable-512.png", "./icones/apple-touch-icon.png", "./icones/favicon-32.png"];
 self.addEventListener("install", e => {
